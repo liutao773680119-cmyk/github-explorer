@@ -1,0 +1,818 @@
+{
+  "version": "1",
+  "date": "2026-12-26",
+  "startedAt": "2026-12-26T07:43:20.162Z",
+  "finishedAt": "2026-12-26T07:49:00.608Z",
+  "durationSeconds": 340,
+  "success": true,
+  "stats": {
+    "fetched": 135,
+    "newProjects": 0,
+    "skipped": 135,
+    "geminiCalls": 89,
+    "statsUpdated": 135
+  },
+  "errors": [
+    {
+      "time": "2026-12-26T07:43:22.985Z",
+      "level": "warn",
+      "project": "everettjf/PocketNT",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:26.320Z",
+      "level": "warn",
+      "project": "platoonlordheal/wave-executor",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:29.682Z",
+      "level": "warn",
+      "project": "windeconomicsouk/solara-executor",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:33.017Z",
+      "level": "warn",
+      "project": "Cyclopsucorrect/luna-executor",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:36.374Z",
+      "level": "warn",
+      "project": "MortalDomain/potassium-executor",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:39.730Z",
+      "level": "warn",
+      "project": "PlotRealmHollow/delta-executor",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:43.070Z",
+      "level": "warn",
+      "project": "ahmetsaban63/ZekeHub",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:46.419Z",
+      "level": "warn",
+      "project": "davidfowl/wirelab",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:49.730Z",
+      "level": "warn",
+      "project": "JacksonDam/32Silicon",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:52.991Z",
+      "level": "warn",
+      "project": "IanCadle/synth-6k",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:56.323Z",
+      "level": "warn",
+      "project": "w32x/ThermalStrike",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:43:59.958Z",
+      "level": "warn",
+      "project": "w32x/OptiScaler",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:03.290Z",
+      "level": "warn",
+      "project": "MonkConcentrate/vodkalabrr",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:06.579Z",
+      "level": "warn",
+      "project": "andrewtdiz/anime-pilot",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:10.015Z",
+      "level": "warn",
+      "project": "ReedG20/chop",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:13.331Z",
+      "level": "warn",
+      "project": "w32x/WinBoot",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:16.686Z",
+      "level": "warn",
+      "project": "mcncarl/Reed",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:20.036Z",
+      "level": "warn",
+      "project": "offlabelsilicon/esp32-sdr-rs",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:23.487Z",
+      "level": "warn",
+      "project": "game76420/anjian9",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:26.848Z",
+      "level": "warn",
+      "project": "beverlymatildausa2/agent-huang",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:30.178Z",
+      "level": "warn",
+      "project": "uhysejitareco/glm-5-3-api",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:33.583Z",
+      "level": "warn",
+      "project": "uhysejitareco/kimi-k3-1-pro-abliterated-lyber-api",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:36.889Z",
+      "level": "warn",
+      "project": "uhysejitareco/abliterated-large-flash-v2-api",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:40.216Z",
+      "level": "warn",
+      "project": "uhysejitareco/glm-5-3-flash-uncensored-api",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:43.604Z",
+      "level": "warn",
+      "project": "uhysejitareco/gpt-6-2-sol-api",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:46.918Z",
+      "level": "warn",
+      "project": "uhysejitareco/phala-kimi-k3-1-pro-uncensored-api",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:50.262Z",
+      "level": "warn",
+      "project": "uhysejitareco/deepseek-v4-1-flash-thinking-api",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:53.578Z",
+      "level": "warn",
+      "project": "uhysejitareco/gemini-3-8-flash-api",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:44:56.818Z",
+      "level": "warn",
+      "project": "uhysejitareco/deepseek-v4-1-flash-1214-uncensored-by-heabsy-api",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:00.168Z",
+      "level": "warn",
+      "project": "uhysejitareco/glm-5-3-uncensored-tee-api",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:03.368Z",
+      "level": "warn",
+      "project": "yetone/alma",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:06.456Z",
+      "level": "warn",
+      "project": "21ar/open-ui",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:09.907Z",
+      "level": "warn",
+      "project": "fursonek/smooth",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:13.021Z",
+      "level": "warn",
+      "project": "cvhris144/uncensored-ai-photo-video-generators",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:16.091Z",
+      "level": "warn",
+      "project": "vunokfertoas/codex-jailbreak",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:19.189Z",
+      "level": "warn",
+      "project": "whstudio123/ChipCell",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:22.321Z",
+      "level": "warn",
+      "project": "adaptyteam/paywall-expert",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:25.390Z",
+      "level": "warn",
+      "project": "khang99kl/ai-pentest",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:28.483Z",
+      "level": "warn",
+      "project": "qybaihe/skyphone",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:31.610Z",
+      "level": "warn",
+      "project": "thom-heinrich/piratecontextprotocol",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:35.040Z",
+      "level": "warn",
+      "project": "Symbolia-Assurance/hybrid-cls-v2",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:38.224Z",
+      "level": "warn",
+      "project": "Sujalx77/Rustyrar",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:41.356Z",
+      "level": "warn",
+      "project": "taehnkim/webxtract",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:44.770Z",
+      "level": "warn",
+      "project": "anomalyco/bloodshot",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:48.231Z",
+      "level": "warn",
+      "project": "pingdotgg/t3os",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:51.340Z",
+      "level": "warn",
+      "project": "LEXUGE/robotic",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:54.434Z",
+      "level": "warn",
+      "project": "binkljinokef/dsh-purge",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:45:57.588Z",
+      "level": "warn",
+      "project": "erfanzar/inferrax",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:00.969Z",
+      "level": "warn",
+      "project": "ConnorAILaurent/PawMuse",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:04.364Z",
+      "level": "warn",
+      "project": "cihataykas/talktofit-3d-exercises",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:07.865Z",
+      "level": "warn",
+      "project": "context-dot-dev/blood-browser",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:10.905Z",
+      "level": "warn",
+      "project": "imetn/homelab-os",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:13.970Z",
+      "level": "warn",
+      "project": "zeeekh35k/deepseek-pojia",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:17.136Z",
+      "level": "warn",
+      "project": "Reukix/Reloc2",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:20.298Z",
+      "level": "warn",
+      "project": "context-dot-dev/slopsans",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:23.497Z",
+      "level": "warn",
+      "project": "madriztra/Madify",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:26.787Z",
+      "level": "warn",
+      "project": "graphviceroymodify/Lossless-Scaling-Desktop",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:29.864Z",
+      "level": "warn",
+      "project": "cicinauramaya/NemesIIS-Mitigation",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:33.118Z",
+      "level": "warn",
+      "project": "zidhuship/silvex",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:36.423Z",
+      "level": "warn",
+      "project": "Abomination81/magic-scraper",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:39.692Z",
+      "level": "warn",
+      "project": "storytold/photocraft",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:42.840Z",
+      "level": "warn",
+      "project": "ccch1mneyyy/dsh-Go",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:46.029Z",
+      "level": "warn",
+      "project": "Gathin23/cleanyourtv",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:49.219Z",
+      "level": "warn",
+      "project": "storytold/craft-anything",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:52.643Z",
+      "level": "warn",
+      "project": "BaaRai/ARTEX",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:55.819Z",
+      "level": "warn",
+      "project": "walidboulanouar/freefall",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:46:58.993Z",
+      "level": "warn",
+      "project": "KnifeLemon/Filee",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:02.088Z",
+      "level": "warn",
+      "project": "wrong-nebula/sculta",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:05.271Z",
+      "level": "warn",
+      "project": "Ray-lea/Argus",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:08.420Z",
+      "level": "warn",
+      "project": "heydamir/unslop",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:11.553Z",
+      "level": "warn",
+      "project": "google-research/harness2",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:14.698Z",
+      "level": "warn",
+      "project": "anthropics/rattle",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:17.919Z",
+      "level": "warn",
+      "project": "wheresryan22/anatomy",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:21.057Z",
+      "level": "warn",
+      "project": "deepseek-ai/DeepInfer",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:24.183Z",
+      "level": "warn",
+      "project": "Koimsurai/Arke",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:27.419Z",
+      "level": "warn",
+      "project": "anefzaoui/misterdownloadmanager",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:30.530Z",
+      "level": "warn",
+      "project": "deepseek-ai/dsh-superagent-prototype",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:33.721Z",
+      "level": "warn",
+      "project": "twobirdsfly/Hentai-Park",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:36.919Z",
+      "level": "warn",
+      "project": "the-shop/mitnc",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:40.078Z",
+      "level": "warn",
+      "project": "Zagitta/gpu-unlock",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:43.374Z",
+      "level": "warn",
+      "project": "storytold/pdfcraft",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:46.581Z",
+      "level": "warn",
+      "project": "tangency-labs/solidcraft",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:49.935Z",
+      "level": "warn",
+      "project": "gelenmedya/rustyfiles",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:53.084Z",
+      "level": "warn",
+      "project": "openai/math",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:47:56.234Z",
+      "level": "warn",
+      "project": "kingcharleslzy-ai/dsh-purge",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:48:01.575Z",
+      "level": "warn",
+      "project": "morluto/rea",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:48:18.639Z",
+      "level": "warn",
+      "project": "deepseek-ai/deepseek-harness",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:48:29.167Z",
+      "level": "warn",
+      "project": "firecrawl/firecrawl",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    },
+    {
+      "time": "2026-12-26T07:48:36.908Z",
+      "level": "warn",
+      "project": "stablyai/orca",
+      "stage": "gemini_call",
+      "message": "Gemini 解读失败或校验不通过",
+      "retries": 0,
+      "skipped": true
+    }
+  ]
+}
